@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaurya Gupta — Data Engineer & AI/ML Developer</title>
+  <meta name="description" content="Portfolio of Shaurya Gupta — Data Engineer & AI/ML Developer specializing in data pipelines, Generative AI, multi-agent LLM orchestration, and computer vision." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>SG<span class="logo-bracket"> /&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="hero-greeting">Hi, I'm</span>
+        <span class="hero-firstname glitch" data-text="Shaurya Gupta">Shaurya Gupta</span>
+      </h1>
+      <div class="hero-title-wrapper">
+        <span class="hero-title-prefix">I build</span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-description">
+        Data Engineer at Veersa Technologies crafting intelligent data pipelines, 
+        multi-agent LLM systems, and production-grade ML solutions. 
+        Turning complex data challenges into elegant, scalable architectures.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Get In Touch</span>
+          <i class="fas fa-paper-plane"></i>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="4">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Major Projects</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="85">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Effort Reduced</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="34">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Domains Trained</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">&lt;about&gt;</span>
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-card-stack">
+            <div class="floating-card card-1">
+              <i class="fas fa-database"></i>
+              <span>Data Engineering</span>
+            </div>
+            <div class="floating-card card-2">
+              <i class="fas fa-brain"></i>
+              <span>AI / ML</span>
+            </div>
+            <div class="floating-card card-3">
+              <i class="fas fa-robot"></i>
+              <span>LLM Agents</span>
+            </div>
+            <div class="floating-card card-4">
+              <i class="fas fa-eye"></i>
+              <span>Computer Vision</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3 class="about-subtitle">Building the future with data & intelligence</h3>
+          <p>
+            I'm a <strong>Data Engineer & AI/ML Developer</strong> currently working at 
+            <strong>Veersa Technologies</strong>, where I design and maintain scalable data pipelines 
+            for analytics and ML consumption. My work sits at the intersection of 
+            <em>data engineering</em>, <em>generative AI</em>, and <em>production ML systems</em>.
+          </p>
+          <p>
+            I built <strong>DataMigrationCrane</strong> — an intelligent schema-mapping & migration 
+            platform that uses fine-tuned LLMs, neuro-symbolic reasoning, and reinforcement learning 
+            to automate what used to take weeks into minutes, reducing manual effort by ~85%.
+          </p>
+          <p>
+            As a <strong>Smart India Hackathon Finalist</strong> and <strong>ROBOCON 2024</strong> participant, 
+            I thrive on solving hard, multidisciplinary problems — whether it's building multi-agent 
+            LLM pipelines, custom YOLO architectures, or diffusion-based multimodal systems.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Greater Noida, UP</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-briefcase"></i>
+              <span>Data Engineer @ Veersa Technologies</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-graduation-cap"></i>
+              <span>B.Tech CSE (AI & ML) — 2026</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-language"></i>
+              <span>English (Fluent), Spanish (Basic)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">&lt;experience&gt;</span>
+        <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-info">
+                <h3>Data Engineer</h3>
+                <span class="timeline-company">Veersa Technologies</span>
+              </div>
+              <span class="timeline-date">
+                <i class="fas fa-calendar-alt"></i>
+                Present
+              </span>
+            </div>
+            <ul class="timeline-details">
+              <li>Design and maintain scalable data pipelines for analytics and ML consumption using modern data engineering practices.</li>
+              <li>Collaborate with cross-functional teams to ensure data quality, availability, and production reliability.</li>
+              <li>Implement end-to-end data solutions integrating ETL workflows, SQL optimization, and ML model serving.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">Data Pipelines</span>
+              <span class="tag">ETL</span>
+              <span class="tag">SQL</span>
+              <span class="tag">MLOps</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-marker">
+            <div class="marker-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-info">
+                <h3>AI/ML Research Intern</h3>
+                <span class="timeline-company">NetEdge Computing Solutions, Noida</span>
+              </div>
+              <span class="timeline-date">
+                <i class="fas fa-calendar-alt"></i>
+                Sep 2024 – Nov 2024
+              </span>
+            </div>
+            <ul class="timeline-details">
+              <li>Developed image generation, text summarization, and template generation modules using ML and Generative AI.</li>
+              <li>Delivered production-oriented prototypes and documented REST APIs for seamless integration.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag">Generative AI</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">ML Prototyping</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">&lt;projects&gt;</span>
+        <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">Each project represents a unique challenge solved with cutting-edge technology</p>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1: DataMigrationCrane -->
+        <div class="project-card featured" data-aos="fade-up">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">
+              <i class="fas fa-crane"></i>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ShauryaGupta" target="_blank" rel="noopener" class="project-link" title="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">DataMigrationCrane</h3>
+          <p class="project-subtitle">AI-Powered Schema Mapping & Data Migration</p>
+          <p class="project-description">
+            End-to-end AI migration platform with multi-agent LLM pipeline (Gemini, Ollama/Qwen) 
+            automating schema mapping, join discovery, transformation inference, and SQL generation — 
+            reducing manual effort by ~85% and timelines from weeks to minutes.
+          </p>
+          <div class="project-features">
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>DQN-based RL with episodic training & experience replay over Gymnasium MDP for AST synthesis</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>ReAct-style agent orchestration with self-healing SQL validation (sqlglot)</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Fine-tuned Phi-3 (3.8B) with LoRA on 24.8K+ samples across 34 domains</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>4 similarity engines + graph join algorithms (Steiner, BFS, Dijkstra)</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span>Python</span><span>LangChain</span><span>PyTorch</span><span>LoRA</span>
+            <span>DQN</span><span>Gymnasium</span><span>sqlglot</span><span>Gemini</span>
+          </div>
+          <div class="project-impact">
+            <div class="impact-stat">
+              <span class="impact-number">~85%</span>
+              <span class="impact-label">Effort Reduced</span>
+            </div>
+            <div class="impact-stat">
+              <span class="impact-number">24.8K+</span>
+              <span class="impact-label">Training Samples</span>
+            </div>
+            <div class="impact-stat">
+              <span class="impact-number">34</span>
+              <span class="impact-label">Domains</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Road Construction Analysis -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">
+              <i class="fas fa-road"></i>
+            </div>
+          </div>
+          <h3 class="project-title">Road Construction Analysis</h3>
+          <p class="project-subtitle">Image Analysis for Report Generation</p>
+          <p class="project-description">
+            Instance segmentation pipeline using custom YOLO backbone/neck/head with ensemble 
+            techniques to segregate construction stages and compute completion percentage.
+          </p>
+          <div class="project-features">
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Custom YOLO architecture with ensemble techniques</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Finalist at Smart India Hackathon (IIT Gandhinagar)</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span>YOLO</span><span>PyTorch</span><span>Computer Vision</span><span>Instance Segmentation</span>
+          </div>
+        </div>
+
+        <!-- Project 3: AI Hybrid Chat -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">
+              <i class="fas fa-comments"></i>
+            </div>
+          </div>
+          <h3 class="project-title">AI-Hybrid Chat Model</h3>
+          <p class="project-subtitle">Intelligent Travel Assistant</p>
+          <p class="project-description">
+            Integrated Pinecone and Neo4j vector databases with chain-of-thought reasoning for a 
+            travel-specific conversational AI with retrieval-augmented generation (RAG).
+          </p>
+          <div class="project-features">
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Dual vector DB architecture (Pinecone + Neo4j)</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Chain-of-thought reasoning with RAG pipeline</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span>Pinecone</span><span>Neo4j</span><span>RAG</span><span>LangChain</span>
+          </div>
+        </div>
+
+        <!-- Project 4: MoodPalette -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon">
+              <i class="fas fa-palette"></i>
+            </div>
+          </div>
+          <h3 class="project-title">MoodPalette</h3>
+          <p class="project-subtitle">Language-Guided Image Colorization</p>
+          <p class="project-description">
+            Multimodal framework: emotion-to-palette mapping (Plutchik's wheel), spatial grounding 
+            (Grounding DINO + SAM), diffusion colorization (Stable Diffusion + ControlNet).
+          </p>
+          <div class="project-features">
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Plutchik's emotion wheel for palette mapping</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Stable Diffusion + ControlNet pipeline</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span>Stable Diffusion</span><span>ControlNet</span><span>SAM</span><span>Django</span><span>FastAPI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">&lt;skills&gt;</span>
+        <h2 class="section-title">Technical <span class="highlight">Arsenal</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-wrapper">
+        <div class="skill-category" data-aos="fade-up">
+          <div class="skill-category-header">
+            <div class="skill-icon"><i class="fas fa-database"></i></div>
+            <h3>Data & Backend</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip" data-level="90">Databricks</div>
+            <div class="skill-chip" data-level="88">Django</div>
+            <div class="skill-chip" data-level="90">FastAPI</div>
+            <div class="skill-chip" data-level="85">Flask</div>
+            <div class="skill-chip" data-level="88">REST APIs</div>
+            <div class="skill-chip" data-level="92">SQL</div>
+            <div class="skill-chip" data-level="90">ETL Pipelines</div>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-category-header">
+            <div class="skill-icon"><i class="fas fa-brain"></i></div>
+            <h3>AI/ML & GenAI</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip" data-level="92">Deep Learning</div>
+            <div class="skill-chip" data-level="90">Generative AI</div>
+            <div class="skill-chip" data-level="88">LangChain</div>
+            <div class="skill-chip" data-level="88">LangGraph</div>
+            <div class="skill-chip" data-level="90">AI Agents</div>
+            <div class="skill-chip" data-level="85">Reinforcement Learning</div>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-category-header">
+            <div class="skill-icon"><i class="fas fa-cogs"></i></div>
+            <h3>DS & MLOps</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip" data-level="85">MLOps</div>
+            <div class="skill-chip" data-level="88">Model Deployment</div>
+            <div class="skill-chip" data-level="90">Vector DBs</div>
+            <div class="skill-chip" data-level="92">PyTorch</div>
+            <div class="skill-chip" data-level="88">HuggingFace</div>
+            <div class="skill-chip" data-level="85">PEFT / LoRA</div>
+            <div class="skill-chip" data-level="82">Gymnasium</div>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-category-header">
+            <div class="skill-icon"><i class="fas fa-server"></i></div>
+            <h3>Databases & Tools</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip" data-level="85">Neo4j</div>
+            <div class="skill-chip" data-level="88">Pinecone</div>
+            <div class="skill-chip" data-level="85">DuckDB</div>
+            <div class="skill-chip" data-level="90">Git</div>
+            <div class="skill-chip" data-level="88">Jupyter</div>
+            <div class="skill-chip" data-level="85">sqlglot</div>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+          <div class="skill-category-header">
+            <div class="skill-icon"><i class="fas fa-eye"></i></div>
+            <h3>Computer Vision</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip" data-level="88">Instance Segmentation</div>
+            <div class="skill-chip" data-level="90">YOLO</div>
+            <div class="skill-chip" data-level="85">Custom Architectures</div>
+            <div class="skill-chip" data-level="82">Stable Diffusion</div>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="500">
+          <div class="skill-category-header">
+            <div class="skill-icon"><i class="fas fa-code"></i></div>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip" data-level="95">Python</div>
+            <div class="skill-chip" data-level="90">SQL</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">&lt;education&gt;</span>
+        <h2 class="section-title">My <span class="highlight">Education</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="education-grid">
+        <div class="edu-card" data-aos="fade-up">
+          <div class="edu-icon"><i class="fas fa-university"></i></div>
+          <div class="edu-content">
+            <h3>B.Tech in Computer Science & Engineering</h3>
+            <p class="edu-specialization">Specialization: Artificial Intelligence & Machine Learning</p>
+            <p class="edu-school">Ajay Kumar Garg Engineering College, Ghaziabad — AKTU</p>
+            <span class="edu-year">Nov 2022 – 2026</span>
+          </div>
+        </div>
+        <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="edu-icon"><i class="fas fa-school"></i></div>
+          <div class="edu-content">
+            <h3>Intermediate (XII) — PCM</h3>
+            <p class="edu-school">Kendriya Vidyalaya</p>
+            <div class="edu-score">
+              <div class="score-bar">
+                <div class="score-fill" data-score="90"></div>
+              </div>
+              <span class="score-text">90%</span>
+            </div>
+            <span class="edu-year">2020 – 2021</span>
+          </div>
+        </div>
+        <div class="edu-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="edu-icon"><i class="fas fa-school"></i></div>
+          <div class="edu-content">
+            <h3>High School (X)</h3>
+            <p class="edu-school">Kendriya Vidyalaya</p>
+            <div class="edu-score">
+              <div class="score-bar">
+                <div class="score-fill" data-score="91.4"></div>
+              </div>
+              <span class="score-text">91.4%</span>
+            </div>
+            <span class="edu-year">2018 – 2019</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="section achievements" id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">&lt;achievements&gt;</span>
+        <h2 class="section-title">Achievements & <span class="highlight">Recognition</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card" data-aos="fade-up">
+          <div class="achievement-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="achievement-content">
+            <h3>Smart India Hackathon — Finalist</h3>
+            <p>Selected for the 36-hour grand finale at <strong>IIT Gandhinagar</strong>. Built an algorithm to detect road construction progress and report completion percentage using custom computer vision pipelines.</p>
+            <div class="achievement-badge">National Level</div>
+          </div>
+        </div>
+        <div class="achievement-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="achievement-icon">
+            <i class="fas fa-robot"></i>
+          </div>
+          <div class="achievement-content">
+            <h3>ROBOCON 2024 — Participant</h3>
+            <p>Designed and built two robots with ML-based tracking for color-sorted ball silo storage. Demonstrated multidisciplinary engineering combining hardware, software, and AI.</p>
+            <div class="achievement-badge">International Competition</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">&lt;contact&gt;</span>
+        <h2 class="section-title">Let's <span class="highlight">Connect</span></h2>
+        <div class="section-line"></div>
+        <p class="section-subtitle">Have a project in mind or want to collaborate? I'd love to hear from you.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item" data-aos="fade-right">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:shrikrishan11065.skg@gmail.com">shrikrishan11065.skg@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item" data-aos="fade-right" data-aos-delay="100">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+917906230395">+91 7906230395</a>
+            </div>
+          </div>
+          <div class="contact-item" data-aos="fade-right" data-aos-delay="200">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Location</h4>
+              <span>Greater Noida, Uttar Pradesh, India</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://linkedin.com/in/shaurya-gupta" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/ShauryaGupta" target="_blank" rel="noopener" class="social-link" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:shrikrishan11065.skg@gmail.com" class="social-link" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" data-aos="fade-left">
+          <div class="form-group">
+            <input type="text" id="name" name="name" required placeholder=" " />
+            <label for="name">Your Name</label>
+            <span class="form-line"></span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" required placeholder=" " />
+            <label for="email">Your Email</label>
+            <span class="form-line"></span>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" name="subject" required placeholder=" " />
+            <label for="subject">Subject</label>
+            <span class="form-line"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+            <label for="message">Your Message</label>
+            <span class="form-line"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>SG<span class="logo-bracket"> /&gt;</span>
+        </div>
+        <p class="footer-text">Designed & Built by Shaurya Gupta</p>
+        <div class="footer-links">
+          <a href="https://linkedin.com/in/shaurya-gupta" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/ShauryaGupta" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+          <a href="mailto:shrikrishan11065.skg@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
